@@ -1,0 +1,6 @@
+{
+  "name": "Abiza Party",
+  "description": "Official civic platform for Abiza Party featuring our policy manifesto, leadership, public town halls, and citizen membership portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
